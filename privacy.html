@@ -56,7 +56,7 @@
             color: #888;
         }
     </style>
-    <!-- Query parameter redirection to dedicated service directories -->
+    <!-- Query parameter and subdomain redirection to dedicated service directories -->
     <script>
         (function() {
             var params = new URLSearchParams(window.location.search);
@@ -65,13 +65,23 @@
                 app = app.toLowerCase();
                 if (app === "kkb") {
                     window.location.replace("/kkb/privacy.html");
+                    return;
                 } else if (app === "stock" || app === "stock-research") {
                     window.location.replace("/stock/privacy.html");
+                    return;
                 } else if (app === "blog") {
                     window.location.replace("/blog/privacy.html");
+                    return;
                 } else if (app === "health-experiment" || app === "health") {
                     window.location.replace("/health-experiment/privacy.html");
+                    return;
+                } else if (app === "auth" || app === "mr-john-auth") {
+                    window.location.replace("/auth/privacy.html");
+                    return;
                 }
+            }
+            if ((window.location.hostname || "").split(".")[0].toLowerCase() === "auth") {
+                window.location.replace("/auth/privacy.html");
             }
         })();
     </script>

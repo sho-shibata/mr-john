@@ -27,6 +27,15 @@ const configMap = {
         serviceType: "株式分析＆クオンツAIターミナル",
         dataTypes: "アカウント情報、ポートフォリオ・仮想取引データ、分析設定、検索履歴など",
         isInvestmentApp: true
+    },
+    "health-experiment": {
+        name: "Health Experiment by Mr John",
+        owner: "Sho Shibata",
+        date: "2026年12月20日",
+        contact: "お問い合わせフォーム（https://blog.mr-john-it.com/inquiry?app=health-experiment）",
+        serviceType: "個人向けヘルスデータ分析・自己実験プラットフォーム（Web/PWA・iOS）",
+        dataTypes: "アカウント情報、生体・ヘルスデータ、フィットネス・体組成データ、自己実験データ、通知設定など",
+        isInvestmentApp: false
     }
 };
 

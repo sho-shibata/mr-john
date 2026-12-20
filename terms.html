@@ -56,6 +56,25 @@
             color: #888;
         }
     </style>
+    <!-- Query parameter redirection to dedicated service directories -->
+    <script>
+        (function() {
+            var params = new URLSearchParams(window.location.search);
+            var app = params.get("app");
+            if (app) {
+                app = app.toLowerCase();
+                if (app === "kkb") {
+                    window.location.replace("/kkb/terms.html");
+                } else if (app === "stock" || app === "stock-research") {
+                    window.location.replace("/stock/terms.html");
+                } else if (app === "blog") {
+                    window.location.replace("/blog/terms.html");
+                } else if (app === "health-experiment" || app === "health") {
+                    window.location.replace("/health-experiment/terms.html");
+                }
+            }
+        })();
+    </script>
 </head>
 <body>
     <div class="container">

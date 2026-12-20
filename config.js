@@ -36,6 +36,15 @@ const configMap = {
         serviceType: "個人向けヘルスデータ分析・自己実験プラットフォーム（Web/PWA・iOS）",
         dataTypes: "アカウント情報、生体・ヘルスデータ、フィットネス・体組成データ、自己実験データ、通知設定など",
         isInvestmentApp: false
+    },
+    "auth": {
+        name: "Mr. John ID",
+        owner: "Sho Shibata",
+        date: "2026年12月20日",
+        contact: "お問い合わせフォーム（https://blog.mr-john-it.com/inquiry?app=mr-john-auth）",
+        serviceType: "Mr. John エコシステム共通統合認証基盤（シングルサインオン）",
+        dataTypes: "アカウント基本情報、外部認証連携情報、パスキー公開鍵、二要素認証設定、セッション・監査ログなど",
+        isInvestmentApp: false
     }
 };
 

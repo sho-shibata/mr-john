@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>プライバシーポリシー - Mr. John ID</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.7;
+            color: #333;
+            max-width: 820px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background-color: #f8fafc;
+        }
+        .container {
+            background-color: #ffffff;
+            padding: 44px;
+            border-radius: 16px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+            border: 1px solid #e2e8f0;
+        }
+        .badge {
+            display: inline-block;
+            background-color: #e0f2fe;
+            color: #0284c7;
+            font-size: 12px;
+            font-weight: bold;
+            padding: 4px 10px;
+            border-radius: 6px;
+            margin-bottom: 12px;
+        }
+        h1 {
+            font-size: 26px;
+            border-bottom: 2px solid #0284c7;
+            padding-bottom: 12px;
+            color: #0f172a;
+            margin-top: 0;
+        }
+        h3 {
+            font-size: 18px;
+            margin-top: 32px;
+            border-left: 4px solid #0284c7;
+            padding-left: 12px;
+            color: #1e293b;
+        }
+        p, li {
+            font-size: 14.5px;
+            color: #334155;
+        }
+        .highlight-box {
+            background-color: #f0fdf4;
+            border: 1px solid #bbf7d0;
+            border-left: 4px solid #16a34a;
+            padding: 16px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        .highlight-box strong {
+            color: #15803d;
+        }
+        .highlight-box p {
+            margin: 8px 0 0 0;
+        }
+        .nav-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 16px;
+            padding-bottom: 16px;
+            border-bottom: 1px solid #e2e8f0;
+            font-size: 13px;
+        }
+        .nav-links a {
+            color: #0284c7;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .nav-links a:hover {
+            text-decoration: underline;
+        }
+        .table-wrap {
+            overflow-x: auto;
+            margin: 16px 0;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 13.5px;
+            color: #334155;
+        }
+        th, td {
+            border: 1px solid #e2e8f0;
+            padding: 10px 12px;
+            text-align: left;
+            vertical-align: top;
+        }
+        th {
+            background-color: #f1f5f9;
+            color: #0f172a;
+            font-weight: 600;
+            white-space: nowrap;
+        }
+        .date {
+            text-align: right;
+            color: #64748b;
+            font-size: 13px;
+            margin-top: 40px;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 13px;
+            color: #94a3b8;
+        }
+        @media (max-width: 600px) {
+            body {
+                padding: 20px 12px;
+            }
+            .container {
+                padding: 24px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="badge">Mr. John ID（mr-john-auth）</div>
+        <h1>プライバシーポリシー</h1>
+        <div class="nav-links">
+            <a href="terms.html">📜 利用規約</a>
+            <span>•</span>
+            <span>🛡️ <strong>プライバシーポリシー</strong></span>
+            <span>•</span>
+            <a href="https://blog.mr-john-it.com/inquiry?app=mr-john-auth" target="_blank" rel="noopener noreferrer">💬 お問い合わせ・サポート</a>
+        </div>
+
+        <p>Sho Shibata（以下、「当方」といいます。）は、Mr. John エコシステム共通統合認証基盤「Mr. John ID」（システム名：mr-john-auth、認証ポータル、認証API、およびこれらに関連する一切のサービスを含み、以下、「本サービス」といいます。）における、ユーザーの個人情報および認証データの取扱いについて、以下のとおりプライバシーポリシー（以下、「本ポリシー」といいます。）を定めます。</p>
+
+        <div class="highlight-box">
+            <strong>🔒 認証情報・パスキー（生体認証）の厳格な取扱いについて</strong>
+            <p>本サービスが取得するメールアドレス、認証情報、およびセッション情報は、<strong>Mr. John エコシステム内における本人確認、シングルサインオン（SSO）、および不正アクセス防止の目的のみ</strong>に利用します。</p>
+            <p><strong>広告配信、マーケティング、データブローカーへの販売、クロスサイトトラッキング、およびユーザーの明示的同意のない第三者提供には一切使用しません。</strong></p>
+            <p>パスワードは不可逆ハッシュ（Argon2id）として保存し、平文では一切保持しません。また、パスキー（WebAuthn / FIDO2）利用時の<strong>指紋・顔認証等の生体情報はユーザー端末内のみで処理され、当方サーバーへ送信・保存されることは一切ありません</strong>（公開鍵のみを保存します）。</p>
+        </div>
+
+        <h3>第1条（収集する情報および収集方法）</h3>
+        <p>当方は、本サービスの提供およびセキュリティ維持のため、以下の情報を取得・保管します。なお、ソーシャルログインにおいて確認済みメールアドレスが既存アカウントと一致する場合、同一ユーザーの認証手段として自動的に紐付けられることがあります。</p>
+
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>情報の区分</th>
+                        <th>主な取得・保管項目</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>1. アカウント基本情報</strong></td>
+                        <td>ユーザー識別子（UUID）、メールアドレス、パスワードハッシュ（Argon2id）、表示名、アバターURL、アカウント状態（有効・メール確認済・二要素認証有効・グローバルロール・連携サービス用カスタムクレーム）、規約同意日時・同意バージョン、ログイン失敗回数・ロック期限、最終ログイン日時</td>
+                    </tr>
+                    <tr>
+                        <td><strong>2. 外部認証連携情報</strong><br>（ソーシャルログイン）</td>
+                        <td>連携プロバイダー名（Google / GitHub / Apple）、プロバイダー側ユーザーID、連携メールアドレス・確認状態、暗号化済み Apple リフレッシュトークン（退会時および外部連携解除時のトークン失効処理のみに使用）、連携日時</td>
+                    </tr>
+                    <tr>
+                        <td><strong>3. パスキー認証情報</strong><br>（WebAuthn / FIDO2）</td>
+                        <td>公開鍵、クレデンシャルID、署名カウンター（クローン検知用）、トランスポート種別、認証器種別（AAGUID・バックアップ状態）、ユーザー設定の端末名称、最終利用日時<br>※生体情報そのものは端末外へ送信されず、当方は一切取得・保存しません。</td>
+                    </tr>
+                    <tr>
+                        <td><strong>4. 二要素認証（TOTP）・<br>リカバリー情報</strong></td>
+                        <td>暗号化済み TOTP 秘密鍵（AES-256-GCM）、検証状態・最終利用タイムステップ（リプレイ防止用）、ハッシュ化済み使い捨てバックアップコード（SHA-256）</td>
+                    </tr>
+                    <tr>
+                        <td><strong>5. セッション・<br>一時トークン情報</strong></td>
+                        <td>ハッシュ化済みリフレッシュトークン（SHA-256）、接続元IPアドレス、User-Agent、有効期限・失効状態、メール確認・パスワードリセット・MFAチャレンジ用の一時トークン、ネイティブアプリ向け PKCE 認可コード</td>
+                    </tr>
+                    <tr>
+                        <td><strong>6. Cookie・<br>ブラウザストレージ</strong></td>
+                        <td>SSO 用リフレッシュCookie（<code>mr_john_rt</code>）、ソーシャルログイン CSRF 防止用一時Cookie（<code>mr_john_oauth_state</code>）、外観テーマ設定（<code>mr_john_theme</code>）、一時的な認証フロー状態</td>
+                    </tr>
+                    <tr>
+                        <td><strong>7. セキュリティ監査ログ</strong></td>
+                        <td>認証イベント種別（ログイン成功・失敗・アカウントロック・MFA・セッション失効・退会等）、ユーザーID、IPアドレス、User-Agent<br>※パスワードやトークン原文等の機密情報はログへ一切記録しません。</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h3>第2条（情報の利用目的）</h3>
+        <p>当方は、収集した情報を以下の目的のみに利用します。</p>
+        <ol>
+            <li>アカウントの作成、本人確認、ログイン認証、および Mr. John エコシステム各サービスへのシングルサインオン（SSO）提供のため</li>
+            <li>メールアドレス確認、パスワードリセット、および重要なセキュリティ通知等のトランザクションメール送信のため</li>
+            <li>二要素認証（TOTP）、パスキー認証、およびアクティブセッション管理機能を提供するため</li>
+            <li>不正アクセス、ブルートフォース攻撃、トークン不正再利用等の検知・防止（アカウントロック、レート制限、監査ログ監視）のため</li>
+            <li>システム障害の調査、セキュリティ品質の向上、システム管理者によるアカウント管理、およびユーザーからのお問い合わせ対応のため</li>
+        </ol>
+
+        <h3>第3条（Mr. John エコシステム内での認証情報連携）</h3>
+        <p>ユーザーが本サービスを通じて当方の運営する連携サービス（<code>*.mr-john-it.com</code> 配下のWebサービスおよび認可済みネイティブアプリケーション）へログインする際、RS256 署名付きトークン（JWT）を通じて、ユーザー識別子（UID）、メールアドレス、表示名、アバターURL、メール確認状態、ロール・カスタムクレーム、MFA 認証状態、および認証方式情報（<code>amr</code>）が当該連携サービスへ伝達されます。</p>
+
+        <h3>第4条（Cookie・ローカルストレージ等の利用）</h3>
+        <ol>
+            <li>本サービスは、Mr. John エコシステム間のシングルサインオン状態を維持するために親ドメイン共有 Cookie（<code>mr_john_rt</code>：<code>HttpOnly; Secure; SameSite=Lax; Domain=.mr-john-it.com</code>）を使用し、ソーシャルログイン時の CSRF 攻撃防止のために一時 Cookie（<code>mr_john_oauth_state</code>：<code>HttpOnly; Secure; SameSite=None</code>、有効期限5分）を使用します。これらはいずれも<strong>認証に必須の機能のみ</strong>に使用し、広告配信や行動追跡（トラッキング）には一切使用しません。</li>
+            <li>ブラウザの <code>localStorage</code> および <code>sessionStorage</code> は、UI のテーマ設定（<code>mr_john_theme</code>）や認証フロー中の一時状態（アクセストークン、MFA 検証状態、リダイレクト先等）の保持のみに使用します。</li>
+        </ol>
+
+        <h3>第5条（第三者提供・外部サービスおよび国外移転）</h3>
+        <ol>
+            <li>当方は、法令に基づく場合またはユーザーの明示的な同意がある場合を除き、ユーザーの個人情報を第三者へ提供・販売しません。</li>
+            <li>当方は、本サービスのインフラ運用および機能提供のため、以下の外部サービスを利用します。
+                <ul>
+                    <li><strong>Google Cloud Platform（Cloud Run / Cloud SQL / Cloud Logging / Secret Manager）</strong>：サーバー運用、データベース保管、およびセキュリティ監査ログ管理</li>
+                    <li><strong>外部認証プロバイダー（Google / GitHub / Apple）</strong>：ユーザーがソーシャルログインを選択した場合のみ認証連携を実施（Sign in with Apple 連携時は、退会時および外部連携解除時のトークン失効処理のため暗号化したリフレッシュトークンを保持）</li>
+                    <li><strong>メール送信サーバー（SMTP）</strong>：本人確認およびパスワードリセット等のトランザクションメール送信のみに使用</li>
+                </ul>
+            </li>
+            <li><strong>外国にある第三者・国外サーバーでの処理（越境移転）</strong>：上記クラウド基盤および外部認証プロバイダー（Google LLC、GitHub, Inc.、Apple Inc. 等の米国法人を含みます）の仕様により、ユーザーのデータが日本国外（主な移転先：米国等）のサーバーにおいて処理・保管される場合があります。各移転先の個人情報の取扱い、適用される法制度および講じられているセキュリティ措置については、各事業者（<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google</a>、<a href="https://docs.github.com/ja/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">GitHub</a>、<a href="https://www.apple.com/jp/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple</a>）のプライバシーポリシーおよびセキュリティ関連文書をご参照ください。</li>
+        </ol>
+
+        <h3>第6条（安全管理措置）</h3>
+        <p>当方は、取得した認証情報および個人情報の漏洩、滅失または毀損を防止するため、以下の技術的・組織的安全管理措置を講じます。</p>
+        <ul>
+            <li>通信経路の全面 TLS（HTTPS）暗号化および厳格な CSP / セキュリティヘッダーの適用</li>
+            <li>パスワードの Argon2id による不可逆ハッシュ化（平文非保存）</li>
+            <li>TOTP 秘密鍵および Apple リフレッシュトークンの AES-256-GCM による暗号化保存</li>
+            <li>リフレッシュトークン、バックアップコード、およびワンタイムトークンの SHA-256 ハッシュ化保存</li>
+            <li>RS256 非対称鍵署名（JWKS 公開鍵ローテーション対応）および RTR（Refresh Token Rotation）による再利用検知</li>
+            <li>連続ログイン失敗時の自動アカウントロック、レート制限、および構造化セキュリティ監査ログによる監視</li>
+        </ul>
+
+        <h3>第7条（保有期間およびデータの確認・変更・削除・開示請求等）</h3>
+        <ol>
+            <li>ユーザーは、認証ポータル（<code>/account</code>）から、自身のプロフィール確認・変更、アクティブセッションの確認および個別・一括ログアウト、外部認証プロバイダーの連携解除、ならびにパスキーの削除をいつでも行うことができます。</li>
+            <li><strong>アカウントの完全削除（退会）</strong>：認証ポータルから本人確認の上でアカウント削除を実行すると、ユーザー情報および紐づくすべての認証データ（アカウント基本情報、外部認証連携情報、パスキー公開鍵、TOTP設定、バックアップコード、セッション・トークン情報）が当方データベースから<strong>即時かつ完全に削除</strong>されます。ただし、以下の点にご留意ください。
+                <ul>
+                    <li>発行済みのステートレスアクセストークンは仕様上、最長15分間有効なまま残る場合があります。</li>
+                    <li>Sign in with Apple 連携中の退会時および外部連携解除時における Apple トークン失効処理はベストエフォートで実行され、外部障害等で完了しなかった場合はユーザー自身で Apple ID 設定から連携を解除する必要があります。</li>
+                    <li><strong>Mr. John ID の退会によって、各連携サービス（Health Experiment by Mr John、Mr.John Stock Research、Blog 等）のデータベース内に保存された個別データは自動削除されません。</strong>各連携サービス内のデータ削除を希望する場合は、退会前に各サービス側で削除手続を行ってください。</li>
+                </ul>
+            </li>
+            <li>セキュリティ監査ログ（Cloud Logging）に記録された認証イベント履歴は、インシデント調査および不正アクセス防止のため、クラウド基盤のログ保持期間経過後に自動的に消去されます。</li>
+            <li><strong>個人情報保護法に基づく請求</strong>：法令に基づく保有個人データの開示、訂正、追加、削除、または利用停止等のご請求は、第10条のお問い合わせ窓口にて受け付け、合理的な範囲での本人確認の上、法令に従い適切に対応します。</li>
+        </ol>
+
+        <h3>第8条（不可抗力・セキュリティ上の免責）</h3>
+        <p>当方は合理的な安全管理措置を講じますが、インターネット通信およびクラウド基盤の性質上、情報の完全な安全性を保証するものではありません。第三者による高度なサイバー攻撃、外部認証プロバイダーやクラウド基盤の障害、またはユーザー側の認証情報管理不備に起因する情報の漏洩、消失、毀損その他一切の損害について、当方は法令上許容される最大限の範囲で責任を負いません。</p>
+
+        <h3>第9条（プライバシーポリシーの変更）</h3>
+        <p>当方は、法令改正や機能変更等に伴い、本ポリシーを改定できるものとします。本ポリシーを改定する場合、当方は改定後の内容および効力発生日を定め、事前に当方ウェブサイト上で周知（重要な変更がある場合は本サービス上またはメール等でもお知らせ）します。改定後の本ポリシーは、当該効力発生日から効力を生じるものとします。</p>
+
+        <h3>第10条（お問い合わせ窓口）</h3>
+        <p>本ポリシーおよび個人情報の取扱いに関するお問い合わせは、以下の窓口までご連絡ください。</p>
+        <ul>
+            <li><strong>運営者</strong>：Sho Shibata</li>
+            <li><strong>お問い合わせ窓口</strong>：<a href="https://blog.mr-john-it.com/inquiry?app=mr-john-auth" target="_blank" rel="noopener noreferrer">公式お問い合わせフォーム（https://blog.mr-john-it.com/inquiry?app=mr-john-auth）</a></li>
+        </ul>
+
+        <div class="date">制定日：2026年12月20日</div>
+
+        <div class="footer">
+            &copy; 2026 Sho Shibata. All Rights Reserved.
+        </div>
+    </div>
+</body>
+</html>
